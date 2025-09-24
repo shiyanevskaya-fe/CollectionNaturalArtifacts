@@ -1,0 +1,40 @@
+// =======================
+// Переменные
+// =======================
+
+// Отступы для блока hero
+$hero-padding-desktop: 115px 0;	// десктоп
+$hero-padding-mobile: 40px 0;	// мобильные устройства
+
+// =======================
+// Стили блока hero
+// =======================
+.hero {
+	background-image: url("../../../public/images/hero.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding: $hero-padding-desktop;
+	color: var(--white);
+
+	&__title {
+		max-width: 688px;
+	}
+
+	&__description {
+		max-width: 635px;
+		margin-top: 16px;
+		margin-bottom: 24px;
+	}
+
+	// =======================
+	// Мобильная версия
+	// =======================
+	@media (max-width: 768px) {
+		padding: $hero-padding-mobile;
+
+		&__title, 
+		&__description {
+			max-width: none;
+		}
+	}
+}

@@ -1,0 +1,43 @@
+#feedback {
+    background-image: url("../../../public/images/feedback.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.feedback {
+    &__container {
+        padding-top: 60px;
+        padding-bottom: 60px;
+        color: var(--white);
+    }
+
+    &__title {
+        padding-bottom: 16px;
+    }
+
+    &__description {
+        max-width: 825px;
+    }
+
+    &__form {
+        margin-top: 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 24px;
+
+        &-input {
+            width: 31.53%;
+            height: 45px;
+            padding: 10.5px 16px;
+            box-sizing: border-box;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+        .feedback__form-input {
+            width: 100%;
+        }
+        
+    }

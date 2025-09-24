@@ -1,0 +1,76 @@
+#catalog {
+  margin-top: 60px;
+
+  .catalog__container {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .catalog__viewport {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .catalog__nav {
+    button {
+      border: none;
+    }
+
+    &-left,
+    &-right {
+      display: block;
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+
+      &::before,
+      &::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        width: 10px;
+        height: 1px;
+        background-color: var(--white);
+      }
+    }
+
+    &-left {
+      left: -20px;
+
+      &::before,
+      &::after {
+        left: 0;
+        transform-origin: left;
+      }
+
+      &::before {
+        transform: rotate(45deg);
+      }
+
+      &::after {
+        transform: rotate(-45deg);
+      }
+    }
+
+    &-right {
+      right: -20px;
+
+      &::before,
+      &::after {
+        right: 0;
+        transform-origin: right;
+      }
+
+      &::before {
+        transform: rotate(45deg);
+      }
+
+      &::after {
+        transform: rotate(-45deg);
+      }
+    }
+  }
+}

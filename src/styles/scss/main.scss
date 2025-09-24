@@ -1,0 +1,20 @@
+@import "./blocks/header";
+@import "./blocks/hero";
+@import "./blocks/catalog";
+@import "./blocks/gallery";
+@import "./blocks/feedback";
+@import "./blocks/footer";
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    margin: 0px 14.86%;
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 0px 10.31vw;
+    }
+}

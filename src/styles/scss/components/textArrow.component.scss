@@ -1,0 +1,68 @@
+.text-arrow {
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--primary-green);
+  cursor: pointer;
+
+  &__arrow {
+    content: '';
+    display: block;
+    width: 43px;
+    position: relative;
+    border: 1px solid currentColor;
+    border-radius: 10px;
+    box-sizing: border-box;
+
+    &::after,
+    &::before {
+      content: '';
+      display: block;
+      background-color: currentColor;
+      width: 8px;
+      border: 1px solid currentColor;
+      border-radius: 10px;
+      transform-origin: right;
+      position: absolute;
+      box-sizing: border-box;
+    }
+
+    &::after {
+      transform: rotate(45deg);
+      top: -0.3px;
+      right: -0.3px;
+    }
+
+    &::before {
+      transform: rotate(-45deg);
+      bottom: -0.3px;
+      right: -0.3px;
+    }
+  }
+
+  &:hover {
+    color: var(--green-hover);
+  }
+
+  &:focus {
+    outline: none;
+  }
+
+  &:focus-visible {
+    outline: 1px solid var(--green-focus);
+    outline-offset: 10px;
+  }
+
+  &:active {
+    color: var(--green-active);
+  }
+
+  &:disabled {
+    color: var(--grey);
+  }
+}

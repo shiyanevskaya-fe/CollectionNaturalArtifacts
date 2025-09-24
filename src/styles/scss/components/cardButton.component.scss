@@ -1,0 +1,32 @@
+.catalog__card-button {
+  cursor: pointer;
+  padding: 10.5px 28.5px;
+  border: 1px solid var(--primary-green);
+  background-color: transparent;
+  color: var(--primary-green);
+  transition: background-color 0.1s ease, color 0.1s ease;
+
+  &:hover {
+    background-color: var(--primary-green);
+    color: var(--background-shade);
+  }
+
+  &:active {
+    background-color: var(--green-active);
+    color: var(--background-shade);
+  }
+
+  &:focus {
+    outline: none;
+  }
+
+  &:focus-visible {
+    outline: 1px solid var(--green-focus);
+    outline-offset: 3px;
+  }
+
+  &:disabled {
+    border-color: var(--grey);
+    color: var(--grey);
+  }
+}
